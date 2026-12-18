@@ -1,6 +1,6 @@
 # Experiment-No.-10-Implementation-of-Wave-Generator-Using-ICL8038-Function-Generator-IC
 
-# Experiment No. 10 – Implementation of Wave Generator Using ICL8038 Function Generator IC
+
 
 ## Aim
 To design and simulate a function generator circuit using the ICL8038 function generator IC and obtain sine, square, and triangular waveforms.
